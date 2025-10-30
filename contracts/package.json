@@ -1,0 +1,26 @@
+{
+  "name": "kyc-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for KYC Management DApp",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run deploy.js --network sepolia",
+    "node": "hardhat node",
+    "verify": "hardhat verify --network"
+  },
+  "keywords": [
+    "blockchain",
+    "kyc",
+    "ethereum",
+    "solidity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "dotenv": "^16.3.1"
+  }
+}
